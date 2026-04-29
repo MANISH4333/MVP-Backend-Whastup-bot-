@@ -1,0 +1,11 @@
+{
+  "pythonPath": "C:/Users/Vinod R Patel/AppData/Local/Programs/Python/Python311/python.exe",
+  "venvPath": ".",
+  "include": ["app", "tests"],
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "pythonVersion": "3.11"
+    }
+  ]
+}
