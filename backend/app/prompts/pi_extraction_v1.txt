@@ -1,0 +1,11 @@
+# Tenar Bot — PI Extraction Prompt v1
+# To be drafted on Day 3 by founder + Manish together.
+#
+# This prompt will:
+# - Define each of the 13 fields with examples
+# - Specify the [REVIEW] rule for low-confidence fields
+# - Explicitly forbid hallucination
+# - Include 2-3 few-shot examples using SYNTHETIC PIs only (never real customer data)
+#
+# Temperature for all calls using this prompt: 0.0
+# Max tokens: 1500

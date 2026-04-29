@@ -1,0 +1,32 @@
+# Tenar WhatsApp Bot — Backend Dependencies
+# Python 3.11 | Tech stack locked per PRD Section 7.1
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+gunicorn==22.0.0
+
+# Async HTTP (WhatsApp API calls)
+httpx==0.27.2
+
+# Azure OpenAI
+openai==1.51.0
+
+# Azure SDKs
+azure-storage-blob==12.23.0
+azure-identity==1.18.0
+azure-keyvault-secrets==4.9.0
+
+# Validation
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-cov==5.0.0
+
+# Linting / formatting (dev only)
+ruff==0.6.9
+black==24.8.0
+mypy==1.11.2

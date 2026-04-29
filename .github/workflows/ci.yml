@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  backend-ci:
+    name: Backend — Lint + Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        working-directory: backend
+        run: pip install -r requirements.txt
+
+      - name: Lint with Ruff
+        working-directory: backend
+        run: ruff check app/
+
+      - name: Run tests
+        working-directory: backend
+        run: pytest tests/ -v --tb=short
+        env:
+          ENVIRONMENT: development
+          WHATSAPP_VERIFY_TOKEN: dummy_verify_token
+          WHATSAPP_ACCESS_TOKEN: dummy_access_token
+          WHATSAPP_PHONE_NUMBER_ID: dummy_phone_id
+          AZURE_OPENAI_API_KEY: dummy_key
+          AZURE_OPENAI_ENDPOINT: https://dummy.openai.azure.com/
+          AZURE_STORAGE_ACCOUNT_NAME: dummy_storage
+          AZURE_STORAGE_ACCOUNT_KEY: dummy_key
